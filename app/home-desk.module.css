@@ -470,7 +470,10 @@
 .intro {
   margin: 0.95em 0 0;
   font-family: var(--home-hand), "Patrick Hand", cursive;
-  font-size: calc(var(--W) * 0.0102);
+  /* 2026-12-07 (Peiwen): one size up (was 0.0102 × W, ~14.7px at 1280×720, now ~18.4px);
+     the long middle line is split in two in home-desk.tsx so it still fits the window.
+     Landscape phones keep their own size below. */
+  font-size: calc(var(--W) * 0.0128);
   line-height: 1.45;
   letter-spacing: 0.02em;
   white-space: nowrap;

@@ -455,7 +455,9 @@ export default function HomeDesk() {
             <p className={styles.intro}>
               I&rsquo;m Peiwen, an HCI student in Paris.
               <br />
-              I build AI products people can understand, and sometimes small worlds like this one.
+              I build AI products people can understand,
+              <br />
+              and sometimes small worlds like this one.
               <br />
               I also run small user studies to check that they really are.
             </p>
