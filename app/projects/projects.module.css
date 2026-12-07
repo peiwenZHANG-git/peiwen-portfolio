@@ -248,7 +248,8 @@
    project's preview. The slanted "discover this way" note goes too: at its floor size
    it lay across the Arm-Swing card. */
 @media (min-width: 600px) and (orientation: landscape) and (max-height: 340px) {
-  .coverSubtitle, .noteNumber { display: none; }
+  .coverSubtitle { display: none; }
+  /* the project number stays, same as on desktop (2026-12-03, Peiwen) */
   .hint { display: none; }
   .cardTitle { font-size: max(12px, calc(30 * var(--u))); }
   .title p { font-size: max(11px, calc(24 * var(--u))); }
