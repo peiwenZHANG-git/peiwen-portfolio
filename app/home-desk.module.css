@@ -88,7 +88,7 @@
   color: var(--pw-ink);
   font: inherit;
   font-family: var(--home-body), system-ui, sans-serif;
-  font-size: 14px;
+  font-size: 16px;
   cursor: pointer;
   transform: translateY(-160%);
   transition: transform 0.2s ease-out;
@@ -1120,4 +1120,10 @@
     margin-top: 4px;
     line-height: 1.32;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .skip { font-size: 17px; }
 }

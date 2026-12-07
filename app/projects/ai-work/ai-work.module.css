@@ -29,7 +29,7 @@
 .overview { padding: 34px 0; border-block: 1px solid var(--pw-rule); }
 .overview h2 { font-size: 29px; }
 .facts { display: grid; grid-template-columns: 1fr .8fr 1.2fr; gap: 36px; margin: 0 0 22px; }
-.root dt { font-weight: 700; font-size: 14px; margin-bottom: 8px; }
+.root dt { font-weight: 700; font-size: 16px; margin-bottom: 8px; }
 .root dd { margin: 0; }
 .root .small { font: 400 14px/1.75 var(--body); color: var(--pw-secondary); }
 .overview .small { margin: 0; max-width: 90ch; }
@@ -42,7 +42,7 @@
 .layout { display: grid; grid-template-columns: 205px minmax(0, 1fr); gap: 60px; align-items: start; padding-top: 68px; }
 .contents { position: sticky; top: 32px; }
 .contents nav { display: flex; flex-direction: column; }
-.contents a { padding: 8px 0; font-size: 15px; line-height: 1.5; text-decoration: none; color: var(--pw-secondary); }
+.contents a { padding: 8px 0; font-size: 16px; line-height: 1.5; text-decoration: none; color: var(--pw-secondary); }
 .contents a:hover { text-decoration: underline; color: var(--pw-ink); }
 .story { min-width: 0; }
 .story section { scroll-margin-top: 30px; padding-bottom: 64px; margin-bottom: 56px; border-bottom: 1px solid var(--pw-rule); }
@@ -58,7 +58,7 @@
 .prototypePair .figure:first-child { rotate: -1deg; }
 .prototypePair .figure:last-child { rotate: 1deg; }
 .flow { list-style: none; padding: 0; margin: 30px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-.flow li { border-top: 2px solid #9fa991; padding: 14px 0; font-size: 15px; line-height: 1.55; }
+.flow li { border-top: 2px solid #9fa991; padding: 14px 0; font-size: 16px; line-height: 1.55; }
 .flow span:not([data-l]) { display: block; font: 24px/1.5 var(--hand); color: #59664e; margin-bottom: 8px; }
 .systemDetail { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: 40px; align-items: center; }
 .systemDetail h3 { margin-top: 0; }
@@ -82,7 +82,7 @@
 .pencilNote { margin: 8px 0 24px 18px !important; font: 22px/1.4 var(--hand); color: #685840; rotate: -1deg; }
 .pencilNote span:not([data-l]) { display: inline-block; margin-right: 6px; rotate: -8deg; }
 .footer { display: flex; gap: 28px; flex-wrap: wrap; }
-.footer p { width: 100%; color: var(--pw-secondary); font-size: 14px; }
+.footer p { width: 100%; color: var(--pw-secondary); font-size: 16px; }
 .footer a { font: 22px/1.5 var(--hand); }
 /* ---- AI-Work additions (2026-10-16) ---- */
 .overview a { font: 19px/1.5 var(--hand); text-decoration-thickness: 1px; }
@@ -144,13 +144,22 @@
   .contents { position: static; padding-bottom: 24px; border-bottom: 1px solid var(--pw-rule); }
   .contents nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
   .contents nav p { grid-column: 1 / -1; margin-bottom: 10px; }
-  .contents a { font-size: 14px; padding-block: 12px; }
+  .contents a { font-size: 16px; padding-block: 12px; }
   .story section { padding-bottom: 35px; margin-bottom: 38px; }
   .systemDetail { gap: 8px; }
   .systemDetail .figure { max-width: 280px; margin-inline: auto; }
   .emotionHighlights { gap: 20px; }
-  .root .small, .figure figcaption { font-size: 14px; }
+  .root .small, .figure figcaption { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .root, .root * { scroll-behavior: auto; animation: none; transition: none; }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .root dt { font-size: 17px; }
+  .contents a { font-size: 17px; }
+  .flow li { font-size: 17px; }
+  .footer p { font-size: 17px; }
 }

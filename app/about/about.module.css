@@ -148,7 +148,7 @@
   list-style: none;
   display: flex;
   justify-content: center;
-  font-size: 12.5px;
+  font-size: 14.5px;
   letter-spacing: 0.08em;
   color: var(--ink);
   opacity: 0.55;
@@ -254,4 +254,10 @@
   .stats {
     display: none;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .stats { font-size: 15.5px; }
 }

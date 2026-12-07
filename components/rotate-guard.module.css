@@ -28,14 +28,14 @@
 
 .rotateText {
   margin: 0 0 22px;
-  font-size: 14px;
+  font-size: 16px;
   color: #8a8072;
 }
 
 /* Quieter than .rotateText — a secondary suggestion, not the main message. */
 .rotateHint {
   margin: -14px 0 22px;
-  font-size: 12px;
+  font-size: 14px;
   color: #a89d8d;
 }
 
@@ -53,4 +53,11 @@
 .rotateBtn:focus-visible {
   outline: 2px solid #93a8ac;
   outline-offset: 2px;
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .rotateText { font-size: 17px; }
+  .rotateHint { font-size: 15px; }
 }

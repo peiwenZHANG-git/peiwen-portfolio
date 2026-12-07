@@ -34,7 +34,7 @@
 .text {
   margin: 6px 0 28px;
   max-width: 38ch;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   color: #6b6255;
 }
@@ -59,4 +59,10 @@
 .home:focus-visible {
   outline: 2px solid #93a8ac;
   outline-offset: 2px;
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .text { font-size: 17px; }
 }

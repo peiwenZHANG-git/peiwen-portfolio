@@ -102,7 +102,7 @@
 .heroDemo figcaption {
   padding: 12px 5px 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.55;
 }
 .heroDemo figcaption span:not([data-l]) {
@@ -199,7 +199,7 @@
   border-bottom: 1px dashed var(--rule);
   color: var(--muted);
   text-decoration: none;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.35;
 }
 .contents a:hover,
@@ -257,7 +257,7 @@
 .figure figcaption {
   margin-top: 10px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.62;
 }
 .pair {
@@ -335,13 +335,13 @@
 .pipeline small {
   margin-top: 8px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.45;
 }
 .pipeline code {
   padding: 0;
   background: transparent;
-  font-size: 10px;
+  font-size: 14px;
 }
 .note {
   border-left: 3px solid var(--gold);
@@ -379,7 +379,7 @@
 .mapping code {
   flex: 0 0 auto;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 .calibration {
   padding: 4px 24px 14px;
@@ -412,7 +412,7 @@
 }
 .stateFlow span:not([data-l]) {
   margin-top: 7px;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.45;
   color: var(--muted);
 }
@@ -483,7 +483,7 @@
 .footer p {
   width: 100%;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
 }
 .footer a {
   font: 22px/1.5 var(--hand);
@@ -580,7 +580,7 @@
     margin-bottom: 10px;
   }
   .contents a {
-    font-size: 14px;
+    font-size: 16px;
     padding-block: 12px;
   }
   .story section {
@@ -608,7 +608,7 @@
   }
   .root .small,
   .figure figcaption {
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -618,4 +618,17 @@
     animation: none;
     transition: none;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .heroDemo figcaption { font-size: 17px; }
+  .contents a { font-size: 16px; }
+  .figure figcaption { font-size: 17px; }
+  .pipeline small { font-size: 15px; }
+  .pipeline code { font-size: 15px; }
+  .mapping code { font-size: 15px; }
+  .stateFlow span:not([data-l]) { font-size: 16px; }
+  .footer p { font-size: 17px; }
 }
