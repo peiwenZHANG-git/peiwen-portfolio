@@ -84,7 +84,7 @@
 .smallerLine .illustration { width: 31vw; aspect-ratio: .84; margin-top: var(--rope-drop, 2px); }
 .smallerLine .titleNote { width: 22vw; min-height: 92px; margin-top: var(--rope-drop, 7px); padding: 20px 5px 12px; }
 .smallerLine .cardTitle { font-size: 15px; }
-.smallerLine .coverSubtitle { margin-top: 7px; font-size: 9px; }
+.smallerLine .coverSubtitle { display: none; }
 .smallerLine .noteNumber { margin-bottom: 3px; font-size: 9px; }
 .decoration { width: 105px; height: 140px; margin-top: -18px; }
 .desktopOnly { display: none; }
@@ -132,6 +132,8 @@
 .coverSubtitle { margin-top: calc(9 * var(--u)); font-size: max(12px, calc(19 * var(--u))); }
 .smallerLine .cardTitle { font-size: max(13px, calc(23 * var(--u))); }
 .smallerLine .coverSubtitle { margin-top: calc(7 * var(--u)); font-size: max(8px, calc(11.5 * var(--u))); white-space: nowrap; }
+/* Lower rope: title and number only; the tagline was too small to read (2026-12-07, Peiwen). */
+.smallerLine .coverSubtitle { display: none; }
 .noteNumber { margin-bottom: calc(5 * var(--u)); font-size: max(10px, calc(18 * var(--u))); }
 .smallerLine .noteNumber { margin-bottom: calc(3 * var(--u)); font-size: max(8px, calc(13 * var(--u))); }
 .decoration { pointer-events: none; }
