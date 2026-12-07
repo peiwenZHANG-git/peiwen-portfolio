@@ -1178,8 +1178,7 @@
  * landscape (max-height: 500px, above) keep their own fixed layout. */
 @media (min-width: 1024px) and (min-height: 501px) {
   .stageWrap {
-    flex: 1 1 0;
-    min-height: 0;
+    flex: none;
     align-items: stretch;
   }
 
@@ -1189,10 +1188,14 @@
     --ctl-row: 24px;
     /* one arrow (56px) plus its 24px gap to the notebook */
     --side: 80px;
+    /* 2026-12-07 (Peiwen chose "bigger notebook, page scrolls"): the notebook no
+       longer has to fit under the header in one screen. It is up to 1.4× the size that
+       would fit (so its text reads at a normal size on short laptop windows), still
+       never wider than 1000px or the room between the arrows; the shell scrolls. */
     --bw: min(
       1000px,
       100cqw - 2 * var(--side) - 3.2cqw,
-      (100cqh - var(--ctl-gap) - var(--ctl-row)) * 1390 / 853
+      (100svh - 250px) * 1390 / 853 * 1.4
     );
 
     position: relative;
@@ -1200,7 +1203,7 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    container-type: size;
+    container-type: inline-size;
   }
 
   .book {
@@ -1218,8 +1221,8 @@
 
   .navBtn {
     position: absolute;
-    /* the notebook's vertical centre: the column (notebook + dots row) is centred */
-    top: calc((100cqh - var(--ctl-gap) - var(--ctl-row)) / 2);
+    /* the notebook's vertical centre (aspect 1390/853) */
+    top: calc(var(--bw) * 853 / 1390 / 2);
     transform: translateY(-50%);
   }
 
