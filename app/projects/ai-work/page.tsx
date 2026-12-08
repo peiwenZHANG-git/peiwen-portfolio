@@ -29,8 +29,8 @@ export default function AiWorkPage() {
         <div>
           <p className={styles.eyebrow}><L en="AI-Work · 2026 · AI agents / Human-in-the-loop" zh="AI-Work · 2026 · AI 智能体 / 人在回路中" /></p>
           <h1><L en="Keep the human in control." zh="让人始终掌控。" /></h1>
-          <p className={styles.lead}><L en="A local Windows assistant (42 MCP tools) that acts on my own mail, files, apps and browser, designed so that I stay in control."
-            zh="一个运行在 Windows 本地的助手（42 个 MCP 工具），能操作我自己的邮件、文件、应用和浏览器，设计目标是让我始终掌控它。" /></p>
+          <p className={styles.lead}><L en="A local Windows assistant (42 MCP tools) that acts on my own mail, files, apps and browser, designed so that I stay in control. I use it myself every day, on my own 3 mailboxes."
+            zh="一个运行在 Windows 本地的助手（42 个 MCP 工具），能操作我自己的邮件、文件、应用和浏览器，设计目标是让我始终掌控它。我自己每天都在用，管理我的 3 个邮箱。" /></p>
           <p className={styles.annotation}><L en="More capable is not the same as more trustworthy." zh="更强，不等于更可信。" /></p>
           <a className={styles.jump} href="#rules"><L en="Read the product rules ↓" zh="直接看产品规则 ↓" /></a>
         </div>
