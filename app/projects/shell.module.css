@@ -39,9 +39,9 @@
   --lift: 150ms ease;
 
   /* Mobile type scale (overridden with cqw inside the desktop stage) */
-  --fs-body: 0.97rem;
-  --fs-small: 0.87rem;
-  --fs-tiny: 0.78rem;
+  --fs-body: 16px;
+  --fs-small: 15.9px;
+  --fs-tiny: 14.5px;
   --fs-h2: 1.24rem;
   --fs-h1: 1.72rem;
   --fs-caption: 1.05rem;
@@ -170,7 +170,7 @@
 .headerNote {
   max-width: 17rem;
   margin: 0.3rem 0 0;
-  font-size: 0.9rem;
+  font-size: 16px;
   line-height: 1.32;
   color: #8a7462;
 }
@@ -1031,7 +1031,7 @@ a.cvLabel:focus-visible {
   .headerNote {
     max-width: 10rem;
     margin: 0 0 0 auto;
-    font-size: 0.82rem;
+    font-size: 15.1px;
     text-align: right;
   }
 
@@ -1064,11 +1064,11 @@ a.cvLabel:focus-visible {
   .panel {
     --fs-h1: clamp(25px, 2.1cqw, 31px);
     --fs-h2: clamp(17px, 1.36cqw, 21px);
-    --fs-h3: clamp(13.5px, 1.08cqw, 16.5px);
-    --fs-body: clamp(13px, 0.97cqw, 15px);
-    --fs-caption: clamp(12px, 0.88cqw, 13.5px);
-    --fs-small: clamp(11px, 0.78cqw, 12.5px);
-    --fs-tiny: clamp(10.5px, 0.72cqw, 11.5px);
+    --fs-h3: clamp(15.5px, 1.08cqw, 16.5px);
+    --fs-body: clamp(15px, 0.97cqw, 15px);
+    --fs-caption: clamp(14px, 0.88cqw, 14px);
+    --fs-small: clamp(14px, 0.78cqw, 14px);
+    --fs-tiny: clamp(14px, 0.72cqw, 14px);
 
     position: absolute;
     top: 17.6%;
@@ -1100,7 +1100,7 @@ a.cvLabel:focus-visible {
   }
 
   .polaroidRole {
-    font-size: clamp(8px, 0.6cqw, 10px);
+    font-size: clamp(14px, 0.6cqw, 14px);
   }
 
   .headingSm {
@@ -1350,7 +1350,7 @@ a.cvLabel:focus-visible {
   }
 
   .shell.shell.shell main :where(p, li, dd) {
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.65;
   }
 
@@ -1372,4 +1372,14 @@ a.cvLabel:focus-visible {
     margin-inline: auto;
     object-fit: contain;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .shell { --fs-body: 17px; }
+  .shell { --fs-small: 16.9px; }
+  .shell { --fs-tiny: 15.5px; }
+  .shell { --fs-caption: 17px; }
+  .headerNote { font-size: 17px; }
 }

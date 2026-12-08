@@ -62,7 +62,7 @@ a { color: inherit; }
 .prototype-intro p, .eyebrow {
   margin: 0 0 0.7rem;
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 14.5px;
   letter-spacing: 0.03em;
 }
 .prototype-intro h1 {
@@ -80,7 +80,7 @@ a { color: inherit; }
   bottom: clamp(1.2rem, 4vw, 3rem);
   margin: 0;
   color: var(--muted);
-  font-size: 0.76rem;
+  font-size: 14.2px;
   pointer-events: none;
   transition: color 400ms ease, opacity 400ms ease;
 }
@@ -102,7 +102,7 @@ a { color: inherit; }
   padding: 0.42rem 0.68rem 0.46rem;
   max-width: 8.5rem;
   color: #6f6a5f;
-  font-size: 0.72rem;
+  font-size: 14px;
   font-style: italic;
   line-height: 1.38;
   /* Drawn, not bordered. CSS corner radii gave a machine-perfect pill next to pencil artwork,
@@ -259,7 +259,7 @@ a { color: inherit; }
     max-width: calc(100% - 2rem);
     text-align: center;
   }
-  .self-talk { top: 26%; left: 5%; max-width: 54%; font-size: 0.68rem; }
+  .self-talk { top: 26%; left: 5%; max-width: 54%; font-size: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -289,4 +289,12 @@ html[data-lang="zh"] [data-l="en"] {
 [data-l="zh"] {
   font-family: "PW WenKai", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   letter-spacing: 0.02em;
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .prototype-intro p, .eyebrow { font-size: 15.5px; }
+  .controls-hint { font-size: 15.2px; }
+  .self-talk { font-size: 15px; }
 }

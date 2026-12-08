@@ -213,7 +213,7 @@
 
 .label {
   color: #9a8877;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .nowTitle {
@@ -258,7 +258,7 @@
   grid-row: span 2;
   align-self: center;
   color: #9a8877;
-  font-size: 14px;
+  font-size: 16px;
   text-align: center;
 }
 
@@ -273,14 +273,14 @@
 
 .trackArtist {
   color: #9a8877;
-  font-size: 12.5px;
+  font-size: 14.5px;
   line-height: 1.2;
 }
 
 .credit {
   margin: 8px 0 0;
   color: #a8978a;
-  font-size: 12px;
+  font-size: 14px;
   text-align: right;
 }
 
@@ -288,4 +288,14 @@
   .panel {
     animation: none;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .label { font-size: 16px; }
+  .trackMark { font-size: 17px; }
+  .trackTitle { font-size: 17px; }
+  .trackArtist { font-size: 15.5px; }
+  .credit { font-size: 15px; }
 }

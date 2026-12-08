@@ -341,13 +341,13 @@
   margin: 0 0 6px;
   color: #9a8877;
   font-family: var(--hand);
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .line {
   margin: 0 0 8px;
   font-family: var(--body);
-  font-size: 14.5px;
+  font-size: 16px;
   line-height: 1.55;
 }
 
@@ -371,7 +371,7 @@
   background: none;
   color: #8c7b69;
   font-family: var(--hand);
-  font-size: 15px;
+  font-size: 16px;
   cursor: pointer;
 }
 
@@ -486,12 +486,12 @@
 
   .chip,
   .action {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   .tag {
     padding: 2px 7px 3px;
-    font-size: 14px;
+    font-size: 16px;
   }
 }
 
@@ -522,7 +522,7 @@
 
   .tag {
     padding: 2px 7px 3px;
-    font-size: 14px;
+    font-size: 17px;
   }
 
   /* her written first-visit hint: hidden on landscape phones (2026-11-09, real-phone
@@ -556,4 +556,15 @@
     bottom: calc(var(--h) * 0.55);
     transform: rotate(-45deg) skew(6deg, 6deg);
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .hint { font-size: 17px; }
+  .chip,
+.action { font-size: 17px; }
+  .asked { font-size: 17px; }
+  .line { font-size: 17px; }
+  .back { font-size: 17px; }
 }

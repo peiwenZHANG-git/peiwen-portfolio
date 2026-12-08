@@ -67,8 +67,8 @@
 .logoBlock { display: flex; align-items: center; gap: 1rem; }
 .logoMark { width: 2.35rem; height: 3rem; fill: none; stroke: #403d39; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
 .logoBlock > span { display: flex; flex-direction: column; gap: .2rem; }
-.logoMeta { color: #777169; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .52rem; letter-spacing: .28em; }
-.headerTools { display: flex; gap: 1.1rem; align-items: center; margin-left: auto; color: #625d56; font-family: ui-sans-serif, system-ui, sans-serif; font-size: .82rem; }
+.logoMeta { color: #777169; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 14px; letter-spacing: .28em; }
+.headerTools { display: flex; gap: 1.1rem; align-items: center; margin-left: auto; color: #625d56; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 15.1px; }
 .headerTools b { color: #b64c48; font-weight: 500; }
 .record { width: 2.35rem; height: 2.35rem; border-radius: 50%; background: radial-gradient(circle, #d88476 0 12%, #3f3b37 13% 23%, #292725 24% 30%, #4d4945 31% 52%, #2d2b29 53% 60%, #5b5650 61% 66%, #262422 67%); box-shadow: inset 0 0 0 1px #6b655e; }
 .musicNote { font-size: 1.45rem; line-height: 1; }
@@ -343,7 +343,7 @@
 }
 
 .prompt p { margin: 0; font-size: clamp(.95rem, 1.3vw, 1.2rem); color: #756f67; letter-spacing: .045em; }
-.prompt > span { display: block; margin-top: .7rem; color: #756f67; font-size: .68rem; letter-spacing: .09em; opacity: 0; transition: opacity 350ms ease; }
+.prompt > span { display: block; margin-top: .7rem; color: #756f67; font-size: 14px; letter-spacing: .09em; opacity: 0; transition: opacity 350ms ease; }
 .prompt > .hintVisible { opacity: 1; }
 
 .swipeHint { display: none; }
@@ -440,7 +440,7 @@
   .logoMark, .logoMeta, .headerTools { display: none; }
   .heroIdentity { top: 23%; }
   .heroIdentity h1, .openingTitle p { font-size: 2rem; }
-  .heroIdentity p, .openingTitle span { font-size: .86rem; letter-spacing: .03em; }
+  .heroIdentity p, .openingTitle span { font-size: 15.8px; letter-spacing: .03em; }
   .mountains { top: 45%; height: 19%; width: 95%; left: -22%; }
   .ground { bottom: 6%; width: 130%; height: 54%; left: -15%; }
   .treeLeft { left: -14%; bottom: 19%; width: 8rem; }
@@ -495,4 +495,12 @@
   .hub[data-opening="active"] .header,
   .hub[data-opening="active"] .prompt { animation: fadeIn .25s .28s ease forwards; }
   .hub[data-opening="active"] .welcome { display: none; }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .logoMeta { font-size: 15px; }
+  .headerTools { font-size: 16.1px; }
+  .prompt > span { font-size: 15px; }
 }

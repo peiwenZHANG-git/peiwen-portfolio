@@ -103,7 +103,7 @@
   max-width: 0;
   overflow: hidden;
   font-family: var(--exp-hand, var(--about-hand, "Patrick Hand", "Segoe Print", cursive));
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1;
   white-space: nowrap;
   opacity: 0;
@@ -150,4 +150,10 @@
   .dock {
     display: none;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .label { font-size: 17px; }
 }

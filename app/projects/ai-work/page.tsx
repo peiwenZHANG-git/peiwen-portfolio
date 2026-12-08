@@ -156,7 +156,7 @@ export default function AiWorkPage() {
                 <p className={styles.resultLabel}><L en="real-world acceptance scenarios" zh="个真实场景验收" /></p>
               </div>
               <div className={styles.resultInsight}>
-                <strong>698</strong>
+                <strong>631</strong>
                 <p className={styles.resultLabel}><L en="automated tests; one concurrency test is intermittent, see the last section" zh="项自动化测试；其中一项并发测试时过时不过，见最后一节" /></p>
               </div>
               <div className={styles.resultInsight}>
@@ -200,7 +200,7 @@ export default function AiWorkPage() {
             <h2><L en="Where the evidence stops" zh="证据到哪里为止" /></h2>
             <ul>
               <li><L en="This is a personal project. I did no user research or usability testing, so I make no claim that it works for other people." zh="这是个人项目，没有做用户研究或可用性测试，所以不声称它对其他用户有效。" /></li>
-              <li><L en="The 9 acceptance scenarios and 698 tests verify function and safety. They are not a user-experience evaluation." zh="9 个验收场景和 698 项测试验证的是功能和安全，不是用户体验评估。" /></li>
+              <li><L en="The 9 acceptance scenarios and 631 tests verify function and safety. They are not a user-experience evaluation." zh="9 个验收场景和 631 项测试验证的是功能和安全，不是用户体验评估。" /></li>
               <li><L en="Daily use means my own 3 mailboxes." zh="日常使用指的是我自己的 3 个邮箱。" /></li>
               <li><L en="Remote access only works on the computer itself for now. Access over the local network was designed but not built." zh="远程访问目前只能在这台电脑本机使用。通过局域网访问已经设计过，但还没有实现。" /></li>
               <li><L en="One concurrency test in the remote-access code fails intermittently: 6 of 30 isolated runs on the current version, and 5 of 30 on the previous one, so the problem predates the latest change. The cause: the one-time token is used up before the server checks which task it belongs to. If a request for the wrong task arrives first, the correct request is rejected too. It is not fixed yet."

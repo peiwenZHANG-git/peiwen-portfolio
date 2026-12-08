@@ -214,7 +214,7 @@ button:focus-visible .drawU {
 }
 .facts {
   margin-top: 6px;
-  font-size: 12.5px;
+  font-size: 14.5px;
   letter-spacing: 0.08em;
   color: var(--pw-ink-faint);
   font-variant-numeric: tabular-nums;
@@ -478,7 +478,7 @@ button:focus-visible .drawU {
 }
 .shelfHead em {
   font-style: normal;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--pw-ink-faint);
 }
 .shelfList {
@@ -566,14 +566,14 @@ button:focus-visible .drawU {
   background-size: 100% 4px;
 }
 .when {
-  font-size: 11.5px;
+  font-size: 15px;
   letter-spacing: 0.06em;
   color: var(--pw-ink-faint);
   margin-top: 5px;
   font-variant-numeric: tabular-nums;
 }
 .learned {
-  font-size: 12.5px;
+  font-size: 15.5px;
   color: var(--pw-ink-soft);
   line-height: 1.4;
   margin-top: 4px;
@@ -603,7 +603,7 @@ button:focus-visible .drawU {
   opacity: 0.3;
 }
 .walkHint {
-  font-size: 12px;
+  font-size: 15px;
   color: var(--pw-ink-faint);
   letter-spacing: 0.02em;
   min-width: 15ch;
@@ -670,7 +670,7 @@ button:focus-visible .drawU {
   margin: 0 0 16px -6px;
   transform: rotate(-2deg);
   background: #efe6d6;
-  font-size: 12.5px;
+  font-size: 14.5px;
   color: var(--pw-ink-soft);
 }
 .ticket > div {
@@ -721,12 +721,12 @@ button:focus-visible .drawU {
 }
 .pageMeta {
   color: var(--pw-ink-soft);
-  font-size: 14.5px;
+  font-size: 17px;
   margin: 0 0 12px;
 }
 .pageDesc {
   color: var(--pw-ink-soft);
-  font-size: 15.5px;
+  font-size: 18px;
   line-height: 1.7;
   margin: 0 0 18px;
 }
@@ -789,17 +789,17 @@ button:focus-visible .drawU {
 .item h3 {
   font-family: var(--pw-hand);
   font-weight: 400;
-  font-size: 20px;
+  font-size: 22px;
   margin: 0;
   line-height: 1.2;
 }
 .itemRole {
-  font-size: 13px;
+  font-size: 16px;
   color: var(--pw-ink-faint);
   margin: 1px 0 3px;
 }
 .item p {
-  font-size: 14px;
+  font-size: 17.5px;
   line-height: 1.55;
   color: var(--pw-ink-soft);
   margin: 0;
@@ -809,7 +809,7 @@ button:focus-visible .drawU {
   padding-left: 16px;
 }
 .bullets li {
-  font-size: 13.5px;
+  font-size: 17.5px;
   line-height: 1.55;
   color: var(--pw-ink-soft);
   margin-bottom: 4px;
@@ -839,11 +839,11 @@ button:focus-visible .drawU {
 
 @media (max-width: 860px) {
   .learned {
-    font-size: 11.5px;
+    font-size: 14px;
     max-width: 14ch;
   }
   .walkHint {
-    font-size: 11px;
+    font-size: 14px;
   }
   .page {
     padding: 28px 20px 20px 22px;
@@ -902,4 +902,20 @@ button:focus-visible .drawU {
   45% {
     translate: 5px 0;
   }
+}
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .facts { font-size: 15.5px; }
+  .shelfHead em { font-size: 16px; }
+  .when { font-size: 15.5px; }
+  .learned { font-size: 16px; }
+  .walkHint { font-size: 15.5px; }
+  .ticket { font-size: 15.5px; }
+  .pageMeta { font-size: 17.5px; }
+  .pageDesc { font-size: 18px; }
+  .itemRole { font-size: 16.5px; }
+  .item p { font-size: 18px; }
+  .bullets li { font-size: 18px; }
 }

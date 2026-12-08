@@ -26,3 +26,10 @@
 .footerRight { position: absolute; left: 1346px; top: 929px; font-size: 16px; line-height: 24px; letter-spacing: 1.1px; transform: rotate(-7deg); }
 .skip { position: absolute; left: 16px; top: 10px; z-index: 10; padding: 8px 12px; background: #fffaf0; transform: translateY(-150%); }
 .skip:focus { transform: none; }
+
+/* Phones in landscape read text at arm's length on a small screen:
+   one step larger than desktop (2026-12-07, Peiwen). */
+@media (orientation: landscape) and (max-height: 500px) {
+  .footerLeft { font-size: 17px; }
+  .footerRight { font-size: 17px; }
+}
