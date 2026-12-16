@@ -42,9 +42,12 @@ export const slots: Record<string, Slot> = {
   "zoo:ill": { x: 1716, w: 118, h: 148, cx: 0.5, dy: 8, rot: -3 },
   "zoo:note": { x: 1838, w: 108, h: 136, cx: 0.5, dy: 9, rot: 2 },
   "decor:peiwen": { x: 1962, w: 140, h: 202, cx: 0.51, dy: -16, rot: 0 },
+  // 2026-12-16: Code Island hangs last on the lower rope, after the Peiwen drawing (no slot moved).
+  "code-island:ill": { x: 2100, w: 118, h: 148, cx: 0.5, dy: 8, rot: 2 },
+  "code-island:note": { x: 2222, w: 108, h: 136, cx: 0.5, dy: 9, rot: -2 },
 };
 
-const lowerKeys = new Set(["decor:botanical", "flight:ill", "flight:note", "decor:flowers", "chess:ill", "chess:note", "decor:wip", "zoo:ill", "zoo:note", "decor:peiwen"]);
+const lowerKeys = new Set(["decor:botanical", "flight:ill", "flight:note", "decor:flowers", "chess:ill", "chess:note", "decor:wip", "zoo:ill", "zoo:note", "decor:peiwen", "code-island:ill", "code-island:note"]);
 /** Rope viewport top edges in illustration units (must match projects.module.css). */
 export const ropeOrigin = { featured: 165, smaller: 520 } as const;
 
