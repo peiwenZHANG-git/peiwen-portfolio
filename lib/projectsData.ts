@@ -94,4 +94,12 @@ export const projects: Project[] = [
     description: "Exploring an animal-inspired desk organizer through CAD, 3D printing, and physical prototypes.",
     href: "/projects/zoo-desk-organizer", image: "/assets/projects/zoo-desk-organizer/final-system.webp", imageAlt: "Physical animal-inspired ZOO desk organizer",
   },
+  // Added 2026-12-16 (Serious Game, with Sharon Awanbor): last on the lower rope (Peiwen's call).
+  // Cover: Peiwen-supplied watercolor (1122 x 1402, same as the others), 2026-12-16.
+  {
+    id: "code-island", cover: "/assets/projects/overview-covers/code-island-cover.webp", label: "Code Island", coverSubtitle: "Code to help", title: "Code Island", subtitle: "a Python game for kids", rope: "smaller", rotation: 1.4,
+    titleZh: "Code Island", subtitleZh: "给孩子的 Python 小游戏", descriptionZh: "一款 Unity 严肃游戏：8–12 岁的孩子用积木拼小程序，帮岛上的邻居干活，学会循环、条件和函数。",
+    description: "A Unity serious game where children aged 8–12 build small block programs to help island neighbours, learning loops, conditions and functions.",
+    href: "/projects/code-island", image: "/assets/projects/code-island/level1-repeat.webp", imageAlt: "Code Island Level 1: Fox waters a row of flowers with a repeat loop",
+  },
 ];
