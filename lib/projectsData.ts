@@ -102,4 +102,12 @@ export const projects: Project[] = [
     description: "A Unity serious game where children aged 8–12 build small block programs to help island neighbours, learning loops, conditions and functions.",
     href: "/projects/code-island", image: "/assets/projects/code-island/level1-repeat.webp", imageAlt: "Code Island Level 1: Fox waters a row of flowers with a repeat loop",
   },
+  // Added 2026-12-16 (Foundations of Knowledge Graph, with Maria Boussenah and Moizza Azhar):
+  // after Code Island on the lower rope (Peiwen's call). Cover: Peiwen-supplied watercolor (1122 x 1402).
+  {
+    id: "linked-data-llms", cover: "/assets/projects/overview-covers/linked-data-llms-cover.webp", label: "Linked Data × LLM", coverSubtitle: "Facts, then words", title: "Linked Data and LLMs", subtitle: "SPARQL · OWL · ChatGPT", rope: "smaller", rotation: -1.4,
+    titleZh: "Linked Data 与大模型", subtitleZh: "SPARQL · OWL · ChatGPT", descriptionZh: "知识图谱课程项目：比较只用 ChatGPT、只用 Linked Data 和两者结合回答复杂问题的效果，并在 Protégé 里做了考试规则本体。",
+    description: "A knowledge-graph course project comparing ChatGPT alone, Linked Data alone and a hybrid on complex questions, plus an exam-regulation ontology in Protégé.",
+    href: "/projects/linked-data-llms", image: "/assets/projects/linked-data-llms/q1-hybrid.webp", imageAlt: "Slide comparing ChatGPT's protein candidates with UniProt evidence",
+  },
 ];

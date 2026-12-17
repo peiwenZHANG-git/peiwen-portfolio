@@ -45,9 +45,12 @@ export const slots: Record<string, Slot> = {
   // 2026-12-16: Code Island hangs last on the lower rope, after the Peiwen drawing (no slot moved).
   "code-island:ill": { x: 2100, w: 118, h: 148, cx: 0.5, dy: 8, rot: 2 },
   "code-island:note": { x: 2222, w: 108, h: 136, cx: 0.5, dy: 9, rot: -2 },
+  // 2026-12-16: Linked Data and LLMs hangs after Code Island (no slot moved).
+  "linked-data-llms:ill": { x: 2342, w: 118, h: 148, cx: 0.5, dy: 8, rot: -2 },
+  "linked-data-llms:note": { x: 2464, w: 108, h: 136, cx: 0.5, dy: 9, rot: 2 },
 };
 
-const lowerKeys = new Set(["decor:botanical", "flight:ill", "flight:note", "decor:flowers", "chess:ill", "chess:note", "decor:wip", "zoo:ill", "zoo:note", "decor:peiwen", "code-island:ill", "code-island:note"]);
+const lowerKeys = new Set(["decor:botanical", "flight:ill", "flight:note", "decor:flowers", "chess:ill", "chess:note", "decor:wip", "zoo:ill", "zoo:note", "decor:peiwen", "code-island:ill", "code-island:note", "linked-data-llms:ill", "linked-data-llms:note"]);
 /** Rope viewport top edges in illustration units (must match projects.module.css). */
 export const ropeOrigin = { featured: 165, smaller: 520 } as const;
 

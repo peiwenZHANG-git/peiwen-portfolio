@@ -574,13 +574,13 @@ export const COMPANION_ANSWERS: CompanionAnswer[] = [
     question: "What have you made?",
     questionZh: "你都做过什么？",
     hidden: true,
-    keywords: ["project", "projects", "made", "built", "build", "work", "portfolio", "reso", "tangram", "maze", "music", "flight", "chess", "zoo", "code island", "作品", "项目"],
+    keywords: ["project", "projects", "made", "built", "build", "work", "portfolio", "reso", "tangram", "maze", "music", "flight", "chess", "zoo", "code island", "linked data", "knowledge graph", "知识图谱", "作品", "项目"],
     answer: [
-      "Twelve things so far: AI-Work, Reso, Arm-Swing VR, ChaseRun, Tangram, Music VR, Maze of Wishes, the Visual Search experiment, Flight Booking, Chess, the ZOO Organizer and Code Island.",
+      "Thirteen things so far: AI-Work, Reso, Arm-Swing VR, ChaseRun, Tangram, Music VR, Maze of Wishes, the Visual Search experiment, Flight Booking, Chess, the ZOO Organizer, Code Island and Linked Data and LLMs.",
       "They’re all hanging in the attic. Come and have a look.",
     ],
     answerZh: [
-      "目前一共十二个项目：AI-Work、Reso、Arm-Swing VR、ChaseRun、七巧板、Music VR、愿望迷宫、视觉搜索实验、机票预订、国际象棋、ZOO Organizer，还有 Code Island。",
+      "目前一共十三个项目：AI-Work、Reso、Arm-Swing VR、ChaseRun、七巧板、Music VR、愿望迷宫、视觉搜索实验、机票预订、国际象棋、ZOO Organizer、Code Island，还有 Linked Data 与大模型。",
       "它们都挂在阁楼里——来看看吧。",
     ],
     actions: [{ kind: "link", href: "/projects", label: "Go to Projects →", labelZh: "去项目页 →" }],
